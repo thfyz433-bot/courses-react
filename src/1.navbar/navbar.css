@@ -1,0 +1,71 @@
+
+
+
+
+
+
+
+@media (max-width:600px){
+   header .logo{
+    position: absolute;
+    top: 20px;
+    left: 180px;
+    
+   }
+
+    header nav ul li a{
+        font-size: 10px;
+        position: relative;
+        top: 20px;
+        left: 20px;
+        gap: 5px;
+        
+    }
+
+    header nav ul li:active{
+        scale: 0.95;
+    }
+
+    .link{
+        position: relative;
+        top: 20px;
+         right: 30px;
+        gap: 0;
+    }
+    .log{
+   margin: 15px;
+    }
+}
+
+
+
+
+@media (max-width:1000px){
+    header .logo{
+        font-size: 22px;
+    }
+
+    header nav ul li a{
+        font-size: 12px;
+        
+    }
+    header nav ul{
+        gap: 15px;
+        margin-left: 15px;
+    }
+    header nav{
+        padding: 20px  15px ;
+    }
+   
+
+    .link{
+        font-size: 12px;
+
+    }
+    .join{
+        padding: 7px 10px;
+    }
+    
+}
+
+

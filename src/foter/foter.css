@@ -1,0 +1,38 @@
+@media (max-width:1000px){
+
+     .foter{
+        padding: 50px;
+
+        
+    }
+
+    .foter input{
+        width: 300px;
+        padding: 3px 5px;
+        font-size: 14px;
+    }
+    .foter a{
+         padding: 4px;
+         position: relative;
+         top: 1px;
+    }
+}
+
+@media (max-width:600px){
+    .foter .container span{
+        font-size: 12px;
+    }
+
+    .foter .container {
+        padding: 0 100px;
+    }
+
+    .foter .container p{
+       
+        display: none;
+    }
+    .foter input{
+        width: 200px;
+        margin-top: 20px;
+    }
+}

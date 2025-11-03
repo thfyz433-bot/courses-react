@@ -1,0 +1,59 @@
+@media (max-width:1000px){
+    div.container5{
+        padding: 15px;
+    }
+
+    #sale{
+        padding: 5px 7px;
+        font-size: 10px;
+        margin: -10px -5px 0;
+        position: relative;
+        bottom: 5px;
+        display: inline-block;
+    }
+
+    #star{
+       
+       padding: 3px 5px 3px 0;
+    }
+
+    #star span{
+        margin: 0;
+        padding: 2px 3px 3px 3px;
+        display: inline-block;
+    }
+
+    #right{
+        padding: 10px;
+       
+    }
+
+}
+
+
+@media (max-width:600px){
+    div.container5{
+        display: block;
+        padding: 0 70px; 
+
+        width: 400px;
+   /* padding-left: 100px; */
+   padding-right: 50px; 
+    }
+      
+      div.container5 img{
+          width: 270px;
+      }
+      .courses{
+        all: unset;
+        display: block;
+        margin: 70px 0;
+        margin-left: 70px;
+      } 
+
+      #right{
+        font-size: 14px;
+        width: 150px;
+      }
+
+}

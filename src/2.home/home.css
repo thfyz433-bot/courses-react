@@ -1,0 +1,43 @@
+@media (max-width:1000px){
+    section #home{
+    padding: 0 100px;
+   
+}
+
+  section #div-container{
+    padding: 100px ;
+    
+  }
+
+  #button{
+   padding: 9px 15px;
+   margin: 30px 10px;
+   display: inline-block;
+  }
+
+   
+
+  #p{
+    margin-top: 10px;
+  }
+
+}
+
+@media (max-width:600px){
+     #button{
+      font-size: 10px;
+     }
+
+    #home span{
+      font-size: 14px;
+    }
+
+
+     #home h1{
+      font-size: 25px;
+     }
+      #p{
+    font-size: 10px;
+  }
+}
+

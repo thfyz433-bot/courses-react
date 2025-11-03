@@ -1,0 +1,39 @@
+@media (max-width:1000px){
+   div .card{
+    /* width: 170px; */
+    padding: 20px;
+ 
+    
+   }
+
+    p{
+    font-size: 10px;
+  }
+  #icon-card{
+    padding: 5px;
+  }
+
+    div .container{
+       padding: 0 ;
+       width: 100%;
+    }
+}
+
+@media (max-width:600px){
+    div .container{
+      display: block;
+     padding-bottom: 10px;
+      padding-left: 50px;
+    }
+
+     div .card{
+             margin: 0;
+      /* padding: 0; */
+      width: 350px;
+      margin-left: 35px;
+      margin-bottom: 20px;
+     }
+}
+
+
+

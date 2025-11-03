@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+ 
+
+
+
+
+:root{
+    --darck-blue:#252B42;
+    --sky-blue:#23A6F0;
+    --light-sky-blue:#b2e3ff;
+    --light-orange:#E77c40;
+    --red:#E74040;
+    --light-pink:#FFDCD1;
+    --light-gray:#737373;
+    --yellow:#F3cd03;
+    --green:#2dc071;
+    --light-green:#b9eaa8;
+}
+body{
+      font-family: "Montserrat", sans-serif;
+      font-size: 16px;
+}
+
+ul{
+    list-style: none;
+
+}
+
+a{
+    text-decoration: none;
+
+}
+
+p{
+    line-height: 1.4;
+}
+.text-primary{
+    color: var(--sky-blue);
+    font-weight: 600;
+}
+
+.text-secondary{
+ color: var(--green);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#courses .courses-container{
+    display: grid;
+    grid-template-columns: 3, 1fr;
+}
+
+
+
+.border{
+    border: solid 1px red;
+}
+
+.flex{
+    display: flex;
+}

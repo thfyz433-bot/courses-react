@@ -1,0 +1,27 @@
+@media(max-width:1000px){
+    #courses{
+        margin: 50px 20px 50px 25px ;
+    }
+    section h2{
+        font-size: 30px;
+    }
+}
+
+
+
+@media (max-width:600px){
+      #courses h2{
+        
+           font-size: 25px;
+
+      }
+
+      #courses span{
+        font-size: 14px;
+      }
+
+      #courses{
+        padding-right: 10px;
+      }
+     
+}
